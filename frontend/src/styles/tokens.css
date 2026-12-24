@@ -1,0 +1,113 @@
+:root,
+[data-theme="light"] {
+  --bg-canvas: #F4F7FB;
+  --bg-surface: #FFFFFF;
+  --bg-surface-elevated: #EAF0F8;
+  --bg-surface-warm: #FFF9EB;
+  --bg-surface-hover: #DDE7F5;
+  --bg-glass: rgba(255, 255, 255, 0.90);
+
+  --border-subtle: #DCE4F0;
+  --border-strong: #BCC9DE;
+  --border-accent: rgba(29, 78, 216, 0.34);
+  --border-gold: rgba(217, 119, 6, 0.35);
+
+  --text-primary: #0B1324;
+  --text-secondary: #1E293B;
+  --text-muted: #5B6882;
+
+  /* Harmonized with official Krikbuzz Live crest: Royal Blue + Gold + Crimson + Emerald */
+  --accent-primary: #1D4ED8;
+  --accent-primary-hover: #1E40AF;
+  --accent-primary-soft: #E0EAFF;
+  --accent-gold: #D97706;
+  --accent-gold-soft: #FEF3C7;
+  --accent-live: #E11D48;
+  --accent-live-soft: #FFE4E6;
+
+  --accent-emerald: #059669;
+  --accent-emerald-deep: #047857;
+  --accent-emerald-soft: #D1FAE5;
+  --accent-orange: #D97706;
+  --accent-orange-soft: #FEF3C7;
+  --accent-amber: #D97706;
+  --accent-amber-soft: #FEF3C7;
+  --accent-red: #E11D48;
+  --accent-red-soft: #FFE4E6;
+  --accent-sky: #1D4ED8;
+  --accent-sky-soft: #E0EAFF;
+  --border-emerald: rgba(5, 150, 105, 0.35);
+  --border-orange: rgba(217, 119, 6, 0.35);
+  --border-sky: rgba(29, 78, 216, 0.34);
+
+  --card-shadow: 0 2px 6px rgba(11, 19, 36, 0.04), 0 12px 28px -12px rgba(29, 78, 216, 0.09);
+  --card-shadow-hover: 0 8px 20px -6px rgba(11, 19, 36, 0.10), 0 20px 40px -14px rgba(29, 78, 216, 0.18);
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #060B16;
+  --bg-surface: #0D1526;
+  --bg-surface-elevated: #142038;
+  --bg-surface-warm: #1A1822;
+  --bg-surface-hover: #1B2A48;
+  --bg-glass: rgba(6, 11, 22, 0.88);
+
+  --border-subtle: #1E2C47;
+  --border-strong: #2D3F63;
+  --border-accent: rgba(59, 130, 246, 0.44);
+  --border-gold: rgba(245, 158, 11, 0.40);
+
+  --text-primary: #F8FAFC;
+  --text-secondary: #CBD5E1;
+  --text-muted: #8B9BB8;
+
+  --accent-primary: #3B82F6;
+  --accent-primary-hover: #2563EB;
+  --accent-primary-soft: rgba(59, 130, 246, 0.16);
+  --accent-gold: #F59E0B;
+  --accent-gold-soft: rgba(245, 158, 11, 0.17);
+  --accent-live: #F43F5E;
+  --accent-live-soft: rgba(244, 63, 94, 0.18);
+
+  --accent-emerald: #10B981;
+  --accent-emerald-deep: #059669;
+  --accent-emerald-soft: rgba(16, 185, 129, 0.16);
+  --accent-orange: #F59E0B;
+  --accent-orange-soft: rgba(245, 158, 11, 0.17);
+  --accent-amber: #F59E0B;
+  --accent-amber-soft: rgba(245, 158, 11, 0.17);
+  --accent-red: #F43F5E;
+  --accent-red-soft: rgba(244, 63, 94, 0.18);
+  --accent-sky: #3B82F6;
+  --accent-sky-soft: rgba(59, 130, 246, 0.16);
+  --border-emerald: rgba(16, 185, 129, 0.40);
+  --border-orange: rgba(245, 158, 11, 0.40);
+  --border-sky: rgba(59, 130, 246, 0.44);
+
+  --card-shadow: 0 4px 10px rgba(0, 0, 0, 0.45), 0 16px 36px -14px rgba(0, 0, 0, 0.72);
+  --card-shadow-hover: 0 12px 26px -10px rgba(0, 0, 0, 0.8), 0 22px 44px -16px rgba(59, 130, 246, 0.28);
+}
+
+:root {
+  --font-sans: 'STIX Two Text', 'Cambria Math', 'Times New Roman', serif;
+  --font-display: 'STIX Two Text', 'Cambria Math', 'Times New Roman', serif;
+  --font-mono: 'STIX Two Text', 'Cambria Math', 'Times New Roman', serif;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-full: 9999px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 48px;
+
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 240ms cubic-bezier(0.22, 1, 0.36, 1);
+}
